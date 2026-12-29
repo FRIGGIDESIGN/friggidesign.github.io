@@ -17,7 +17,7 @@
   const cur = $('.cur');
   if (cur && matchMedia('(hover:hover) and (pointer:fine)').matches) {
     document.body.classList.add('cursor-on');
-    const lbl = $('span', cur);
+    const lbl = $('.t', cur);
     let x = -100, y = -100, cx = x, cy = y;
     addEventListener('mousemove', e => { x = e.clientX; y = e.clientY; });
     (function loop() { cx += (x - cx) * .35; cy += (y - cy) * .35; cur.style.transform = `translate(${cx - 9}px,${cy - 9}px)`; requestAnimationFrame(loop); })();
